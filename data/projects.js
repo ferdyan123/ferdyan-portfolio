@@ -566,7 +566,7 @@ export const siteConfig = {
   whatsapp: '6281311973602',
   whatsappMessage: 'Halo Ferdyan, saya tertarik untuk diskusi project!',
   whatsappMessage_en: 'Hi Ferdyan, I would like to discuss a project!',
-  domain: 'ferdyan.my.id',
+  domain: 'ferdyansyahwal.my.id',
   metaTitle: 'Ferdyan Syahwal — Digital Product Builder',
   metaDescription: 'Web developer & digital product builder. Spesialis landing page, web app, dan integrasi AI untuk pasar Indonesia.',
   metaDescription_en: 'Web developer & digital product builder. Specializing in landing pages, web apps, and AI integration.',
