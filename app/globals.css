@@ -5,12 +5,12 @@
 @tailwind utilities;
 
 :root {
-  --bg: #0a0a0a;
-  --accent: #7F77DD;
-  --accent-dim: #534AB7;
-  --surface: #111111;
-  --border: #1e1e1e;
-  --muted: #888787;
+  --bg: #07040F;
+  --accent: #A78BFA;
+  --accent-dim: #7C3AED;
+  --surface: #110A24;
+  --border: #261A47;
+  --muted: #A39BBA;
 }
 
 * {
@@ -49,3 +49,84 @@ body {
   background: var(--accent-dim);
   border-radius: 2px;
 }
+/* ---- Galaksi ---- */
+.hero-name {
+  background: linear-gradient(180deg, #ffffff 35%, #c4b0ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 34px rgba(139, 92, 246, 0.55));
+}
+.nebula {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(70px);
+  animation: drift 16s ease-in-out infinite alternate;
+}
+.nebula-a { width: 60vw; height: 55vh; left: -14vw; top: 6%; background: radial-gradient(closest-side, rgba(124, 58, 237, 0.55), transparent); }
+.nebula-b { width: 55vw; height: 60vh; right: -12vw; top: 28%; background: radial-gradient(closest-side, rgba(192, 80, 246, 0.4), transparent); animation-delay: -8s; }
+.planet-glow {
+  position: absolute;
+  left: 1%;
+  right: 1%;
+  top: 2%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  box-shadow: 0 -18px 90px 6px rgba(167, 139, 250, 0.55);
+}
+.rock { animation: float ease-in-out infinite alternate; }
+.twinkle { opacity: 0.55; animation: twinkle 5s ease-in-out infinite; }
+.rise { animation: rise 0.8s cubic-bezier(0.23, 1, 0.32, 1) both; }
+
+@keyframes drift { to { transform: translate3d(5vw, -4vh, 0) scale(1.12); } }
+@keyframes float { from { transform: translateY(-9px) rotate(-6deg); } to { transform: translateY(11px) rotate(7deg); } }
+@keyframes twinkle { 50% { opacity: 0.12; } }
+@keyframes rise { from { opacity: 0; transform: translateY(26px); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .nebula, .rock, .twinkle, .rise { animation: none; }
+}
+
+.grad { background: linear-gradient(100deg, #e9d5ff, #a78bfa 50%, #c026d3); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.glass { border: 1px solid rgba(255, 255, 255, 0.12); background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(10px); }
+.card { border-radius: 1.75rem; padding: 1.75rem; border: 1px solid rgba(196, 176, 255, 0.18); background: linear-gradient(160deg, rgba(124, 58, 237, 0.28), rgba(18, 8, 41, 0.85) 55%); transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease; }
+.card:hover { transform: translateY(-6px); border-color: rgba(196, 176, 255, 0.5); box-shadow: 0 24px 60px rgba(124, 58, 237, 0.35); }
+.btn-primary { border-radius: 999px; background: #7c3aed; padding: 0.85rem 1.9rem; font-weight: 700; box-shadow: 0 0 34px rgba(124, 58, 237, 0.7); transition: transform 0.2s, background 0.2s; }
+.btn-primary:hover { background: #8b5cf6; transform: translateY(-2px); }
+.orb { display: inline-block; border-radius: 50%; background: radial-gradient(circle at 30% 30%, #f3e8ff, #a78bfa 30%, #4c1d95 68%, #160a33); box-shadow: 0 0 16px rgba(167, 139, 250, 0.7); }
+.planet-face { background: radial-gradient(circle at 30% 30%, #7c3aed, #2e1065 55%, #0d0620); box-shadow: 0 0 50px rgba(124, 58, 237, 0.55); }
+.planet-face::after { content: ''; position: absolute; inset: 0; border-radius: 50%; box-shadow: inset -26px -22px 46px rgba(5, 2, 14, 0.8), inset 8px 8px 20px rgba(233, 213, 255, 0.45); pointer-events: none; }
+.orbit { position: absolute; inset: 31% -14%; border-radius: 50%; border: 2px solid rgba(196, 176, 255, 0.55); border-top-color: transparent; transform: rotate(-17deg); z-index: 1; pointer-events: none; filter: drop-shadow(0 0 6px #7c3aed); }
+.sat { display: block; position: relative; width: 56px; height: 56px; }
+.sat::before { content: ''; position: absolute; inset: 14px; border-radius: 50%; background: radial-gradient(circle at 30% 30%, #f3e8ff, #8b5cf6 40%, #2e1065); box-shadow: 0 0 22px #7c3aed; }
+.sat i { position: absolute; inset: 0; border-radius: 50%; border: 1px dashed rgba(196, 176, 255, 0.45); animation: spin 9s linear infinite; }
+.sat i::after { content: ''; position: absolute; top: -3px; left: 50%; width: 7px; height: 7px; border-radius: 50%; background: #fff; box-shadow: 0 0 10px #a78bfa; }
+.radar { position: absolute; inset: 0; display: grid; place-items: center; pointer-events: none; }
+.radar i { grid-area: 1 / 1; width: 320px; aspect-ratio: 1; border-radius: 50%; border: 1px solid rgba(167, 139, 250, 0.45); animation: ping-slow 5s ease-out infinite; }
+.radar i:nth-child(2) { animation-delay: -1.66s; }
+.radar i:nth-child(3) { animation-delay: -3.33s; }
+.marquee { animation: marquee 30s linear infinite; }
+.swing { transform-origin: top center; animation: swing 5s ease-in-out infinite alternate; }
+@media (min-width: 1024px) { .step:nth-child(2) { transform: translateY(2.5rem); } .step:nth-child(3) { transform: translateY(5rem); } .step:nth-child(4) { transform: translateY(7.5rem); } .step:nth-child(5) { transform: translateY(10rem); } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes ping-slow { from { transform: scale(0.4); opacity: 1; } to { transform: scale(2.4); opacity: 0; } }
+@keyframes marquee { to { transform: translateX(-50%); } }
+@keyframes swing { from { transform: rotate(-2.5deg); } to { transform: rotate(2.5deg); } }
+@media (prefers-reduced-motion: reduce) { .sat i, .radar i, .marquee, .swing { animation: none; } }
+.comet { position: absolute; top: 18%; left: -20%; width: 160px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, transparent, #f3e8ff); transform: rotate(16deg); animation: comet 7s ease-in infinite; }
+@keyframes comet { 0%, 70% { translate: 0 0; opacity: 0; } 75% { opacity: 1; } 100% { translate: 110vw 30vw; opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .comet { display: none; } }
+
+/* Planet serah terima, tiap satu beda */
+.world { display: block; position: relative; margin: 0 auto; width: 92px; height: 92px; border-radius: 50%; box-shadow: 0 0 36px rgba(124, 58, 237, 0.65); }
+.world::before { content: ''; position: absolute; inset: 0; border-radius: 50%; box-shadow: inset -18px -14px 28px rgba(5, 2, 14, 0.75), inset 6px 6px 14px rgba(255, 255, 255, 0.4); }
+.world::after { content: ''; position: absolute; }
+.world-1 { background: radial-gradient(circle at 35% 30%, #e9d5ff, #8b5cf6 45%, #3b0764); }
+.world-1::after { inset: 34px -24px; border-radius: 50%; border: 3px solid #d8b4fe; border-top-color: transparent; transform: rotate(-18deg); }
+.world-2 { background: repeating-linear-gradient(168deg, #f0abfc 0 9px, #a21caf 9px 20px, #581c87 20px 28px); }
+.world-3 { background: radial-gradient(circle at 30% 62%, #1e3a8a 0 11px, transparent 12px), radial-gradient(circle at 66% 34%, #1e3a8a 0 15px, transparent 16px), radial-gradient(circle at 68% 74%, #1e3a8a 0 7px, transparent 8px), #60a5fa; }
+.world-4 { background: radial-gradient(circle at 40% 35%, #fff7ed, #fb923c 40%, #9a3412); box-shadow: 0 0 44px rgba(251, 146, 60, 0.6); }
+.world-4::after { top: -6px; right: -12px; width: 26px; height: 26px; border-radius: 50%; background: radial-gradient(circle at 30% 30%, #fff, #a8a29e 55%, #44403c); }
+.world-5 { background: conic-gradient(from 40deg, #2dd4bf, #0f766e, #99f6e4, #115e59, #2dd4bf); }
+.world-5::after { inset: 38px -20px; border-radius: 50%; border: 2px solid #99f6e4; transform: rotate(62deg); }
+.world-6 { background: radial-gradient(circle at 28% 34%, #cbd5e1 0 8px, transparent 9px), radial-gradient(circle at 62% 58%, #94a3b8 0 13px, transparent 14px), radial-gradient(circle at 54% 22%, #94a3b8 0 6px, transparent 7px), #e2e8f0; }

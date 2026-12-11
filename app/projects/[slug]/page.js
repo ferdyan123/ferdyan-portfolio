@@ -1,11 +1,8 @@
+import fs from 'node:fs'
+import path from 'node:path'
 import { notFound } from 'next/navigation'
 import { projects } from '@/data/projects'
-import ProjectHero from '@/components/project/ProjectHero'
-import ProjectOverview from '@/components/project/ProjectOverview'
-import ProjectDocs from '@/components/project/ProjectDocs'
-import ProjectTech from '@/components/project/ProjectTech'
-import ProjectCTA from '@/components/project/ProjectCTA'
-import NextProject from '@/components/project/NextProject'
+import ProjectView from '@/components/ProjectView'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 
@@ -29,15 +26,15 @@ export default function ProjectPage({ params }) {
   const currentIndex = projects.indexOf(project)
   const nextProject = projects[(currentIndex + 1) % projects.length]
 
+  // hanya tampilkan screenshot yang filenya ada
+  const shots = (project.screenshots ?? [])
+    .filter((src) => fs.existsSync(path.join(process.cwd(), 'public', src)))
+    .map((src) => ({ src, name: path.parse(src).name }))
+
   return (
     <main>
       <Navbar />
-      <ProjectHero project={project} />
-      <ProjectOverview project={project} />
-      <ProjectDocs project={project} />
-      <ProjectTech project={project} />
-      <ProjectCTA project={project} />
-      <NextProject project={nextProject} />
+      <ProjectView project={project} next={nextProject} shots={shots} />
       <Footer />
     </main>
   )

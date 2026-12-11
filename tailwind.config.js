@@ -8,12 +8,12 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        bg: '#0a0a0a',
-        accent: '#7F77DD',
-        'accent-dim': '#534AB7',
-        surface: '#111111',
-        border: '#1e1e1e',
-        muted: '#888787',
+        bg: '#07040F',
+        accent: '#A78BFA',
+        'accent-dim': '#7C3AED',
+        surface: '#110A24',
+        border: '#261A47',
+        muted: '#A39BBA',
       },
       fontFamily: {
         sans: ['Plus Jakarta Sans', 'sans-serif'],

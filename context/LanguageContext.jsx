@@ -6,7 +6,7 @@ import { content } from '@/data/content'
 const LanguageContext = createContext(null)
 
 export function LanguageProvider({ children }) {
-  const [lang, setLang] = useState('en')
+  const [lang, setLang] = useState('id')
 
   // Load saved preference on mount
   useEffect(() => {

@@ -355,7 +355,7 @@ The site features a brand achievement stats section, a showcase of premium servi
 export const stats = [
   { value: '9+', label: 'Projects Completed', label_en: 'Projects Completed' },
   { value: '98%', label: 'Kepuasan Klien', label_en: 'Client Satisfaction' },
-  { value: '7–14', label: 'Hari Rata-rata Pengerjaan', label_en: 'Days Avg. Delivery' },
+  { value: '2–3', label: 'Minggu Pengerjaan', label_en: 'Weeks Delivery' },
   { value: '1yr', label: 'Pengalaman', label_en: 'Experience' },
 ]
 
@@ -437,8 +437,8 @@ export const whyMe = [
     icon: '⚡',
     title: 'Fast Delivery',
     title_en: 'Fast Delivery',
-    desc: 'Estimasi pengerjaan 7–14 hari kerja dengan timeline yang transparan sejak awal.',
-    desc_en: 'Estimated turnaround of 7–14 working days, with a transparent timeline from day one.',
+    desc: 'Estimasi pengerjaan 2–3 minggu dengan timeline yang transparan sejak awal.',
+    desc_en: 'Estimated turnaround of 2–3 weeks, with a transparent timeline from day one.',
   },
   {
     icon: '✨',

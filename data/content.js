@@ -21,10 +21,9 @@ export const content = {
       ctaPrimary: 'Hubungi via WhatsApp',
       ctaSecondary: 'Lihat Portfolio',
       stats: [
-        { value: '8+', label: 'Proyek Selesai' },
+        { value: '12', label: 'Proyek Dikerjakan' },
         { value: '98%', label: 'Kepuasan Klien' },
-        { value: '7–14', label: 'Hari Rata-rata Pengerjaan' },
-        { value: '1yr', label: 'Pengalaman' },
+        { value: '2–3', label: 'Minggu Pengerjaan' },
       ],
       floatingCard1Title: '8+ Proyek',
       floatingCard1Sub: 'telah dikirim',
@@ -55,7 +54,7 @@ export const content = {
         { label: 'Digital Product Builder', icon: '📦' },
         { label: 'Freelancer', icon: '🧑‍💻' },
         { label: 'UI-Focused Developer', icon: '✦' },
-        { label: 'Fast Delivery (7–14 hari)', icon: '⚡' },
+        { label: 'Fast Delivery (2–3 minggu)', icon: '⚡' },
       ],
       ctaLink: 'Diskusikan proyek Anda dengan saya',
       aiBadgeTitle: 'AI-Augmented Developer',
@@ -136,7 +135,7 @@ export const content = {
         {
           icon: '⚡',
           title: 'Pengerjaan Cepat',
-          desc: 'Estimasi pengerjaan 7–14 hari kerja dengan timeline yang transparan sejak awal.',
+          desc: 'Estimasi pengerjaan 2–3 minggu dengan timeline yang transparan sejak awal.',
         },
         {
           icon: '✨',
@@ -213,7 +212,7 @@ export const content = {
       noteMid: 'setelah deal. Timeline total rata-rata',
       noteEnd: '.',
       noteValue1: '1–3 hari',
-      noteValue2: '7–14 hari',
+      noteValue2: '2–3 minggu',
     },
     cta: {
       eyebrow: "Mari Bekerja Sama",
@@ -229,9 +228,9 @@ export const content = {
         { step: '03', title: 'Revisi' },
         { step: '04', title: 'Launch & Support' },
       ],
-      guaranteeBadge: 'Garansi revisi 5 hari + bebas error sistem 4 bulan',
+      guaranteeBadge: 'Garansi revisi 14 hari + bebas error sistem 4 bulan',
       guaranteeDetail:
-        'Setiap proyek termasuk garansi revisi & penyesuaian minor selama 5 hari setelah serah terima, dan garansi bebas error sistem selama 4 bulan (di luar isu hosting/domain pihak ketiga atau perubahan kode oleh pihak lain).',
+        'Setiap proyek termasuk garansi revisi & penyesuaian minor selama 14 hari setelah serah terima, dan garansi bebas error sistem selama 4 bulan (di luar isu hosting/domain pihak ketiga atau perubahan kode oleh pihak lain).',
     },
     footer: {
       tagline: 'Membangun pengalaman digital — bukan sekadar website.',
@@ -269,10 +268,9 @@ export const content = {
       ctaPrimary: 'Contact via WhatsApp',
       ctaSecondary: 'View Portfolio',
       stats: [
-        { value: '8+', label: 'Projects Completed' },
+        { value: '12', label: 'Projects Built' },
         { value: '98%', label: 'Client Satisfaction' },
-        { value: '7–14', label: 'Days Avg. Delivery' },
-        { value: '1yr', label: 'Experience' },
+        { value: '2–3', label: 'Weeks Delivery' },
       ],
       floatingCard1Title: '8+ Projects',
       floatingCard1Sub: 'shipped',
@@ -303,7 +301,7 @@ export const content = {
         { label: 'Digital Product Builder', icon: '📦' },
         { label: 'Freelancer', icon: '🧑‍💻' },
         { label: 'UI-Focused Developer', icon: '✦' },
-        { label: 'Fast Delivery (7–14 days)', icon: '⚡' },
+        { label: 'Fast Delivery (2–3 weeks)', icon: '⚡' },
       ],
       ctaLink: "Let's discuss your project",
       aiBadgeTitle: 'AI-Augmented Developer',
@@ -384,7 +382,7 @@ export const content = {
         {
           icon: '⚡',
           title: 'Fast Delivery',
-          desc: 'Typical turnaround of 7–14 working days with a transparent timeline from day one.',
+          desc: 'Typical turnaround of 2–3 weeks with a transparent timeline from day one.',
         },
         {
           icon: '✨',
@@ -461,7 +459,7 @@ export const content = {
       noteMid: 'after the deal is confirmed. Average total timeline',
       noteEnd: '.',
       noteValue1: '1–3 days',
-      noteValue2: '7–14 days',
+      noteValue2: '2–3 weeks',
     },
     cta: {
       eyebrow: "Let's Work Together",
@@ -477,9 +475,9 @@ export const content = {
         { step: '03', title: 'Revision' },
         { step: '04', title: 'Launch & Support' },
       ],
-      guaranteeBadge: '5-day revision guarantee + 4-month system error coverage',
+      guaranteeBadge: '14-day revision guarantee + 4-month system error coverage',
       guaranteeDetail:
-        'Every project includes a 5-day revision & minor-adjustment guarantee after handover, plus 4 months of system error coverage (excluding third-party hosting/domain issues or code changes made by other parties).',
+        'Every project includes a 14-day revision & minor-adjustment guarantee after handover, plus 4 months of system error coverage (excluding third-party hosting/domain issues or code changes made by other parties).',
     },
     footer: {
       tagline: 'Building digital experiences — not just websites.',
