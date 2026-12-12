@@ -1,5 +1,3 @@
-import fs from 'node:fs'
-import path from 'node:path'
 import { notFound } from 'next/navigation'
 import { projects } from '@/data/projects'
 import ProjectView from '@/components/ProjectView'
@@ -26,10 +24,7 @@ export default function ProjectPage({ params }) {
   const currentIndex = projects.indexOf(project)
   const nextProject = projects[(currentIndex + 1) % projects.length]
 
-  // hanya tampilkan screenshot yang filenya ada
-  const shots = (project.screenshots ?? [])
-    .filter((src) => fs.existsSync(path.join(process.cwd(), 'public', src)))
-    .map((src) => ({ src, name: path.parse(src).name }))
+  const shots = (project.screenshots ?? []).map((src) => ({ src, name: src.split('/').pop().split('.')[0] }))
 
   return (
     <main>

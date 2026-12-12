@@ -296,7 +296,6 @@ The site showcases 6 core services (Residential Design, Interior, Commercial Spa
     cover: '/projects/archinova/cover.jpg',
     mockup: '/projects/archinova/mockup.png',
     screenshots: [
-      '/projects/archinova/home.png',
       '/projects/archinova/tentang.png',
       '/projects/archinova/layanan.png',
       '/projects/archinova/portofolio.png',
@@ -343,9 +342,7 @@ The site features a brand achievement stats section, a showcase of premium servi
       '/projects/savoria/home.png',
       '/projects/savoria/tentang.png',
       '/projects/savoria/layanan.png',
-      '/projects/savoria/galeri.png',
       '/projects/savoria/menu.png',
-      '/projects/savoria/testimoni.png',
     ],
     featured: true,
   },
