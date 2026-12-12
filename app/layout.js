@@ -4,6 +4,7 @@ import { TransitionProvider } from '@/components/TransitionContext'
 import PageTransition from '@/components/PageTransition'
 import { LanguageProvider } from '@/context/LanguageContext'
 import CursorGlow from '@/components/CursorGlow'
+import ShootingStars from '@/components/ShootingStars'
 
 export const metadata = {
   title: siteConfig.metaTitle,
@@ -25,6 +26,7 @@ export default function RootLayout({ children }) {
         <LanguageProvider>
           <TransitionProvider>
             <CursorGlow />
+            <ShootingStars />
             <PageTransition />
             {children}
           </TransitionProvider>

@@ -10,7 +10,7 @@ export default function Works() {
   const { t, lang } = useLanguage()
   const w = t.works
   return (
-    <Section id="works" eyebrow={w.eyebrow} title={w.headline} accent={w.headlineAccent} sub={w.sub} glow="right">
+    <Section id="works" eyebrow={w.eyebrow} title={w.headline} accent={w.headlineAccent} sub={w.sub} glow="right" className="!pt-12 md:!pt-14">
       <div className="grid gap-x-8 gap-y-16 sm:grid-cols-2 lg:grid-cols-4">
         {featured.map((item, i) => (
           <ScrollFx key={item.title} y={120 + i * 40} rotate={i % 2 ? 10 : -10} className={i % 2 ? 'lg:mt-10' : ''}>

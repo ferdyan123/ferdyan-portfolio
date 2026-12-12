@@ -2,6 +2,7 @@
 
 import { useEffect, Suspense } from 'react'
 import { useSearchParams } from 'next/navigation'
+import Intro from '@/components/Intro'
 import Navbar from '@/components/Navbar'
 import Hero from '@/components/Hero'
 import Works from '@/components/Works'
@@ -35,6 +36,7 @@ export default function Home() {
       <Suspense fallback={null}>
         <ScrollHandler />
       </Suspense>
+      <Intro />
       <Navbar />
       <Hero />
       <About />

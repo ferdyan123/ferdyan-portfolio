@@ -53,6 +53,8 @@ export default function Journey() {
   const titleRef = useRef(null)
   const [active, setActive] = useState(0)
   const [mounted, setMounted] = useState(false)
+  const [up, setUp] = useState(false) // arah scroll terakhir
+  const lastP = useRef(0)
 
   const { scrollYProgress } = useScroll({ target: sectionRef, offset: ['start start', 'end end'] })
   // Scroll hanya memilih tujuan; geraknya dianimasikan pegas supaya selalu mulus
@@ -123,6 +125,8 @@ export default function Journey() {
 
   const aim = useCallback(
     (p) => {
+      if (p !== lastP.current) setUp(p < lastP.current)
+      lastP.current = p
       const s = p * (n + INTRO) - INTRO
       const idx = clamp(Math.floor(s), 0, n - 1)
       posTarget.set(idx)
@@ -187,7 +191,6 @@ export default function Journey() {
         <div aria-hidden="true" className="absolute inset-0 pointer-events-none">
           <img ref={galaxyRef} src="/space/galaxy.jpg" alt="" className="absolute left-0 top-0 max-w-none will-change-transform" />
           <StarField count={110} />
-          <span className="comet" />
         </div>
 
         <svg aria-hidden="true" className="absolute inset-0 w-full h-full">
@@ -229,10 +232,14 @@ export default function Journey() {
           </p>
           <button
             type="button"
-            onClick={() => sectionRef.current.nextElementSibling?.scrollIntoView({ behavior: 'smooth' })}
+            onClick={() => {
+              const el = sectionRef.current
+              if (up) el.previousElementSibling?.scrollIntoView({ behavior: 'smooth', block: 'end' })
+              else el.nextElementSibling?.scrollIntoView({ behavior: 'smooth' })
+            }}
             className="rounded-full border border-white/20 bg-white/5 px-5 py-2 text-sm font-semibold hover:border-accent active:scale-[.97]"
           >
-            {lang === 'en' ? 'Skip' : 'Lewati'} ↓
+            {lang === 'en' ? 'Skip' : 'Lewati'} {up ? '↑' : '↓'}
           </button>
         </div>
       </div>

@@ -37,9 +37,9 @@ export function Reveal({ children, delay = 0, className = '' }) {
   )
 }
 
-export default function Section({ id, eyebrow, title, accent, sub, glow = 'left', children }) {
+export default function Section({ id, eyebrow, title, accent, sub, glow = 'left', className = '', children }) {
   return (
-    <section id={id} className="relative overflow-hidden px-5 py-24 md:py-32">
+    <section id={id} className={`relative overflow-hidden px-5 py-24 md:py-32 ${className}`}>
       <div aria-hidden="true" className="absolute inset-0 pointer-events-none">
         <div className={`nebula ${glow === 'left' ? 'nebula-a' : 'nebula-b'} opacity-70`} />
         <StarField count={50} />

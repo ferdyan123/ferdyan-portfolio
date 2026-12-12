@@ -7,6 +7,7 @@ import { siteConfig } from '@/data/projects'
 import { formatWhatsApp } from '@/lib/utils'
 import { useLanguage } from '@/context/LanguageContext'
 import StarField from '@/components/StarField'
+import ShootingStars from '@/components/ShootingStars'
 
 // depth = seberapa jauh batu ikut gerak kursor
 const ROCKS = [
@@ -70,6 +71,7 @@ export default function Hero() {
         </motion.div>
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_70%_45%_at_50%_38%,rgba(7,4,15,.55),transparent)]" />
         <StarField count={60} />
+        <ShootingStars className="in-hero" />
 
         {ROCKS.map((r, i) => (
           <div

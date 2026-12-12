@@ -24,6 +24,7 @@ const COPY = {
       ['Video animasi tutorial', 'Cara pakai dijelaskan lewat video.'],
       ['Buku panduan', 'Langkah-langkah tertulis untuk Anda dan tim.'],
       ['Website sudah diuji', 'Dicek di HP dan laptop sebelum diserahkan.'],
+      ['Kode proyek di GitHub', 'Link repositori berisi kode lengkap proyek Anda.'],
     ],
   },
   en: {
@@ -43,6 +44,7 @@ const COPY = {
       ['Animated tutorial video', 'How to use it, on video.'],
       ['User guide', 'Written steps for you and your team.'],
       ['Fully tested', 'Checked on phone and laptop before handover.'],
+      ['Source code on GitHub', 'A repository link with your full project code.'],
     ],
   },
 }
@@ -94,14 +96,14 @@ export default function Process() {
       </section>
 
       <Section id="handover" eyebrow={c.bonusEyebrow} title={c.bonusTitle} accent={c.bonusAccent} glow="right">
-        <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="mx-auto flex max-w-5xl flex-wrap justify-center gap-3">
           {c.bonus.map(([title, desc], i) => (
-            <li key={title}>
+            <li key={title} className="w-[calc(50%-0.375rem)] lg:w-[calc(25%-0.5625rem)]">
               <ScrollFx x={[-90, 0, 90][i % 3]} y={80} className="h-full">
-                <div className="card h-full !p-8 text-center">
+                <div className="card h-full !rounded-2xl !p-4 text-center md:!p-5">
                   <span aria-hidden="true" className={`world world-${i + 1}`} />
-                  <h3 className="mt-6 text-xl font-bold md:text-2xl">{title}</h3>
-                  <p className="mt-2 text-[#C9BEE8]">{desc}</p>
+                  <h3 className="mt-3 text-sm font-bold md:text-base">{title}</h3>
+                  <p className="mt-1 text-xs leading-relaxed text-[#C9BEE8]">{desc}</p>
                 </div>
               </ScrollFx>
             </li>
