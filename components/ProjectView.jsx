@@ -12,7 +12,7 @@ export default function ProjectView({ project: p, next, shots }) {
   const { lang } = useLanguage()
   const en = lang === 'en'
   const pick = (key) => (en && p[`${key}_en`]) || p[key]
-  const facts = [[en ? 'Role' : 'Peran', p.role], [en ? 'Duration' : 'Durasi', pick('duration')], [en ? 'Year' : 'Tahun', p.year]].filter(([, value]) => value)
+  const facts = [[en ? 'Role' : 'Peran', p.role], [en ? 'Duration' : 'Durasi', pick('duration')], [en ? 'Date' : 'Tanggal', pick('date')]].filter(([, value]) => value)
 
   return (
     <>
@@ -36,9 +36,7 @@ export default function ProjectView({ project: p, next, shots }) {
             ))}
           </dl>
           {p.mockup && (
-            <div className="relative mt-12 aspect-[16/10] overflow-hidden rounded-3xl border border-[#A78BFA]/30 shadow-[0_30px_100px_rgba(124,58,237,.5)]">
-              <Image src={p.mockup} alt={p.title} fill sizes="(max-width: 900px) 92vw, 896px" className="object-cover" />
-            </div>
+            <Image src={p.mockup} alt={p.title} width={1920} height={1440} priority sizes="(max-width: 900px) 92vw, 896px" className="mt-12 h-auto w-full rounded-3xl border border-[#A78BFA]/30 shadow-[0_30px_100px_rgba(124,58,237,.5)]" />
           )}
         </div>
       </header>

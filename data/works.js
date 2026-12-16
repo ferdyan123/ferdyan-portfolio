@@ -7,10 +7,11 @@ export const apps = [
   bySlug.swimtrack,
   bySlug.kelolakelas,
   bySlug.fintrack,
+  bySlug['toko-ular'],
 ]
 
 export const webs = [
-  ...['journalyze-web', 'lulusai', 'tradevision', 'berkah-qurban', 'archinova', 'savoria', 'kelolakelas-web', 'toko-ular'].map((s) => bySlug[s]),
+  ...['journalyze-web', 'lulusai', 'tradevision', 'berkah-qurban', 'archinova', 'savoria', 'kelolakelas-web'].map((s) => bySlug[s]),
 ]
 
 export const featured = ['journalyze-app', 'swimtrack', 'archinova', 'savoria'].map((s) => bySlug[s])
