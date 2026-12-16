@@ -37,6 +37,7 @@ Built with vanilla JS and Supabase as the backend — supporting cross-device cl
     githubUrl: null,
     cover: '/projects/journalyze-app/cover.jpg',
     mockup: '/projects/journalyze-app/mockup.png',
+    planet: '/projects/journalyze-app/planet.jpg',
     screenshots: [
       '/projects/journalyze-app/home.png',
       '/projects/journalyze-app/risiko.png',

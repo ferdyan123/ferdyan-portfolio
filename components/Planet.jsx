@@ -11,7 +11,7 @@ export default function Planet({ item, lang }) {
         <span aria-hidden="true" className="orbit" />
         <div className="planet-face relative h-full w-full overflow-hidden rounded-full">
           {item.mockup ? (
-            <Image src={item.mockup} alt={item.title} fill sizes="230px" className="object-cover transition duration-700 group-hover:scale-110" />
+            <Image src={item.planet ?? item.mockup} alt={item.title} fill sizes="230px" className="object-cover transition duration-700 group-hover:scale-110" />
           ) : (
             <span className="grid h-full place-items-center px-6 text-center font-mono text-xs text-[#E9D5FF]/70">
               {lang === 'en' ? 'photo coming soon' : 'foto menyusul'}
