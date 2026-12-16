@@ -35,7 +35,7 @@ export default function Navbar() {
     <header className="fixed inset-x-0 top-0 z-50 px-4 pt-4">
       <nav className="mx-auto flex max-w-3xl items-center justify-between gap-2 rounded-full border border-white/10 bg-[#0D0620]/70 px-3 py-2 shadow-[0_8px_40px_rgba(124,58,237,.25)] backdrop-blur-xl">
         <button type="button" onClick={() => (pathname === '/' ? window.scrollTo({ top: 0, behavior: 'smooth' }) : router.push('/'))} className="flex items-center gap-2 pl-2 font-extrabold tracking-widest">
-          <span aria-hidden="true" className="orb h-5 w-5" />
+          <img src="/space/logo.png" alt="" className="h-7 w-7" />
           FS
         </button>
         <div className="hidden md:flex">{links}</div>
