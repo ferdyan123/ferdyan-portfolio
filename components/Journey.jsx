@@ -15,7 +15,9 @@ const HUES = [0, 28, -34, 14, -18]
 
 const clamp = (v, a = 0, b = 1) => Math.min(Math.max(v, a), b)
 const lerp = (a, b, t) => a + (b - a) * t
-const shot = (title) => projects.find((p) => p.title === title)?.mockup
+// Judul di Perjalanan yang beda dari judul proyeknya
+const ALIAS = { 'KelolaKelas Go Public': 'KelolaKelas Landing Page', 'KelolaKelas Goes Public': 'KelolaKelas Landing Page', 'Online Snake Shop': 'Toko Ular Online' }
+const shot = (title) => projects.find((p) => p.title === (ALIAS[title] ?? title))?.mockup
 
 function Story({ item, chapter }) {
   const img = shot(item.title)

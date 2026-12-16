@@ -12,7 +12,7 @@ export default function ProjectView({ project: p, next, shots }) {
   const { lang } = useLanguage()
   const en = lang === 'en'
   const pick = (key) => (en && p[`${key}_en`]) || p[key]
-  const facts = [[en ? 'Role' : 'Peran', p.role], [en ? 'Duration' : 'Durasi', pick('duration')], [en ? 'Year' : 'Tahun', p.year]]
+  const facts = [[en ? 'Role' : 'Peran', p.role], [en ? 'Duration' : 'Durasi', pick('duration')], [en ? 'Year' : 'Tahun', p.year]].filter(([, value]) => value)
 
   return (
     <>
@@ -27,7 +27,7 @@ export default function ProjectView({ project: p, next, shots }) {
           <p className="mt-8 font-mono text-xs uppercase tracking-[0.35em] text-accent">{p.category}</p>
           <h1 className="hero-name mt-3 text-4xl font-extrabold leading-tight md:text-7xl">{p.title}</h1>
           <p className="mx-auto mt-5 max-w-2xl text-lg text-[#D8CCF5]">{pick('shortDesc')}</p>
-          <dl className="glass mx-auto mt-8 grid max-w-2xl grid-cols-3 divide-x divide-white/10 rounded-2xl">
+          <dl className="glass mx-auto mt-8 grid max-w-2xl auto-cols-fr grid-flow-col divide-x divide-white/10 rounded-2xl">
             {facts.map(([label, value]) => (
               <div key={label} className="px-2 py-4">
                 <dt className="text-xs text-muted">{label}</dt>
@@ -68,10 +68,12 @@ export default function ProjectView({ project: p, next, shots }) {
 
       {shots.length > 0 && (
         <Section eyebrow={en ? 'Screens' : 'Tampilan'} title={en ? 'Inside the' : 'Isi di'} accent={en ? 'product' : 'dalamnya'} glow="right">
-          <div className="columns-1 gap-5 md:columns-2">
+          <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
             {shots.map((s) => (
-              <Reveal key={s.src} className="mb-5 break-inside-avoid">
-                <Image src={s.src} alt={`${p.title}: ${s.name}`} width={1200} height={800} sizes="(max-width: 768px) 92vw, 560px" className="h-auto w-full rounded-2xl border border-[#A78BFA]/25" />
+              <Reveal key={s.src} className="h-full">
+                <figure className="flex h-full items-center justify-center rounded-2xl border border-[#A78BFA]/25 bg-[#120829]/70 p-3">
+                  <Image src={s.src} alt={`${p.title}: ${s.name}`} width={1200} height={800} sizes="(max-width: 768px) 92vw, 560px" className="h-auto w-full rounded-xl" />
+                </figure>
               </Reveal>
             ))}
           </div>
